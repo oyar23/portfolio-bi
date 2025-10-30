@@ -1,0 +1,22 @@
+Ticker,Empresa,Tipo,Sector,Pais,Ticker_USD,Ratio_Conversion
+BMA.BA,Banco Macro S.A.,ADR,Finanzas,Argentina,BMA,10
+GGAL.BA,Grupo Financiero Galicia,ADR,Finanzas,Argentina,GGAL,10
+YPFD.BA,YPF S.A.,ADR,Energia,Argentina,YPF,1
+TGNO4.BA,TGN Clase D,Accion Arg.,Gas y Petroleo,Argentina,TGNO4.BA,1
+IRS2W.BA,IRSA Propiedades,Accion Arg.,Real Estate,Argentina,IRS,2
+LOMA.BA,Loma Negra,CEDEAR,Materiales,Argentina,LOMA,2
+CEPU.BA,Central Puerto,Accion Arg.,Energia,Argentina,CEPU,1
+TGS2U.BA,TGS Clase B,Accion Arg.,Gas y Petroleo,Argentina,TGS,1
+ECOG.BA,Edenor,CEDEAR,Utilidades,Argentina,EDN,10
+ALUA.BA,Aluar,Accion Arg.,Materiales,Argentina,ALUA,1
+AAPL.BA,Apple Inc.,CEDEAR,Tecnologia,Argentina,AAPL,10
+AMZN.BA,Amazon.com Inc.,CEDEAR,Consumo Discrec.,Argentina,AMZN,7
+KO.BA,Coca-Cola,CEDEAR,Consumo Est.,Argentina,KO,5
+MSFT.BA,Microsoft Corp.,CEDEAR,Tecnologia,Argentina,MSFT,10
+GOOGL.BA,Alphabet (Google),CEDEAR,Tecnologia,Argentina,GOOGL,12
+TSLA.BA,Tesla, Inc.,CEDEAR,Consumo Discrec.,Argentina,TSLA,10
+SPY,S&P 500 ETF,Benchmark,Indice,EEUU,SPY,1
+GLD,SPDR Gold Trust,Benchmark,Commodity,EEUU,GLD,1
+USO,United States Oil Fund,Benchmark,Commodity,EEUU,USO,1
+^TNX,US 10-Yr Treasury Yield,Benchmark,Bono,EEUU,^TNX,1
+GD30D,Bono Arg 2030 (USD),Benchmark,Bono,Argentina,GD30.VI,1
